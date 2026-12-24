@@ -1,0 +1,36 @@
+{
+  "shot": "S01",
+  "blender": "5.3.1",
+  "source": "01_project/Ember.blend",
+  "baked_file": "03_cache/Ember_Baked.blend",
+  "baked_sha256": "b21daa7360045147b9e2be6dfd6aac525c05a535dbbee5d8c228d0fa7903fb4b",
+  "playback": {
+    "first_frame": 1,
+    "last_frame_inclusive": 600,
+    "fps": 60,
+    "seconds": 10
+  },
+  "motion_bake": {
+    "type": "Action F-Curves sampled at integer frames. No external simulation.",
+    "first_key": 0,
+    "last_key_inclusive": 601,
+    "keys_per_channel": 602,
+    "step_in_frames": 1,
+    "interpolation": "LINEAR",
+    "channels": 34,
+    "animated_values": "Camera and light transforms, optical parameters and light energy.",
+    "boundary_samples": "0 and 601 extend the sampled motion around the first and last exposure. They are not extra output frames."
+  },
+  "simulation_cache": [],
+  "external_dependencies": [],
+  "verification": {
+    "file": "08_preview/checks/Verification.txt",
+    "script": "08_preview/checks/reopen.py",
+    "result": "PASS",
+    "compared_frames": 600,
+    "compared_matrices": 197400,
+    "max_world_matrix_error": 0.0,
+    "max_optics_and_energy_error": 0.0
+  },
+  "usage": "Use the editable master for curve retiming. Use the sampled copy for frame playback. Motion between integer frames can differ because the baked copy uses linear interpolation."
+}

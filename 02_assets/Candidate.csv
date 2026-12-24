@@ -1,0 +1,5 @@
+﻿作品,工程版本,交付角色,镜头,工程文件,Blender,渲染与色彩,分辨率,帧率,含首尾范围,秒数,是否使用后期及软件,外部模拟,声音
+余温,1.1,主工程,S01,01_project/Ember.blend,5.3.1,"Cycles, 24 samples, AgX - High Contrast",1920x1080,60,1-600,10,Blender 视频序列编辑器，FFmpeg 7.1.1 编码,无,2 条独立声轨，另附 1 条合并母带
+余温,1.1,同镜头的可选控制版,S01,01_project/Ember_Controls.blend,5.3.1,同主工程，7 根控制骨,1920x1080,60,1-600,10,同一成片，未另行剪辑,无,沿用同一母带
+余温,1.1,同镜头的逐帧烘焙版,S01,03_cache/Ember_Baked.blend,5.3.1,同主工程，逐帧采样,1920x1080,60,1-600,10,同一成片，未另行剪辑,无,沿用同一母带
+余温,1.1,剪辑与混音,S01,05_edit/Ember_Edit.blend,5.3.1,"Blender VSE, Standard, sRGB",1920x1080,60,1-600,10,有，图序与音轨由 Blender 组装，成片由 FFmpeg 7.1.1 编码,无,01_Ember.wav 和 02_Contact.wav

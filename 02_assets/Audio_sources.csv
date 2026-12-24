@@ -1,0 +1,4 @@
+﻿文件名,来源,用途,格式,源录音字节数,源录音SHA256,交付声轨SHA256,后期
+01_Ember.wav,OpenAI Sound,器乐,PCM 16-bit stereo 48000 Hz,1920044,0bce4dccfc4e5e1befec8b62c03f2e596e50615518ddb76347163af8c4290528,fc99138231e2fd4c6483f3dcb0cd3a7676340af96d794a5cf259b58b0c0b2d56,滤除频带两端的噪声，整体调平并淡入淡出。
+02_Contact.wav,OpenAI Sound,拟音,PCM 16-bit stereo 48000 Hz,1920044,ababd19c416311435ab0f660bac36b9bb7c628eefba0b0a4a8a06188cfa3b307,6ef32cfeadbea21488ddd5e52fa2e4f93b23252dd18c0039068c71fca362cfc2,消除直流偏移，裁剪摩擦与触点声，定位并柔化首尾。
+03_Master.wav,01_Ember.wav + 02_Contact.wav,两轨混音,PCM 16-bit stereo 48000 Hz,见上方两条交付轨,见上方两条交付轨 SHA256,863b4ba556433eb6ee0f1c623abf374df60cee24e3422d123be3323c775f8afc,两轨同步混合后量化为 PCM16。成片编码输入。

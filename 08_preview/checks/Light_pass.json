@@ -1,0 +1,77 @@
+{
+  "purpose": "Separate the light path from camera motion. Each row holds the same camera and samples three positions of one lamp. These are isolated test renders, not extra shots.",
+  "size": [
+    384,
+    216
+  ],
+  "samples": 4,
+  "world_strength": 0,
+  "exposure_difference_EV": 1,
+  "motion_blur": false,
+  "renderer": "Cycles CPU",
+  "rows": [
+    {
+      "fixed_camera_frame": 107,
+      "only_lamp": "Brush",
+      "light_frame": 94,
+      "average_luma_8bit": 4.52585,
+      "peak_luma_8bit": 232
+    },
+    {
+      "fixed_camera_frame": 107,
+      "only_lamp": "Brush",
+      "light_frame": 107,
+      "average_luma_8bit": 5.22067,
+      "peak_luma_8bit": 247
+    },
+    {
+      "fixed_camera_frame": 107,
+      "only_lamp": "Brush",
+      "light_frame": 120,
+      "average_luma_8bit": 6.18222,
+      "peak_luma_8bit": 254
+    },
+    {
+      "fixed_camera_frame": 169,
+      "only_lamp": "Brush",
+      "light_frame": 157,
+      "average_luma_8bit": 13.1905,
+      "peak_luma_8bit": 254
+    },
+    {
+      "fixed_camera_frame": 169,
+      "only_lamp": "Brush",
+      "light_frame": 169,
+      "average_luma_8bit": 14.95878,
+      "peak_luma_8bit": 249
+    },
+    {
+      "fixed_camera_frame": 169,
+      "only_lamp": "Brush",
+      "light_frame": 181,
+      "average_luma_8bit": 14.43235,
+      "peak_luma_8bit": 253
+    },
+    {
+      "fixed_camera_frame": 455,
+      "only_lamp": "Sweep",
+      "light_frame": 436,
+      "average_luma_8bit": 19.03366,
+      "peak_luma_8bit": 244
+    },
+    {
+      "fixed_camera_frame": 455,
+      "only_lamp": "Sweep",
+      "light_frame": 455,
+      "average_luma_8bit": 19.74829,
+      "peak_luma_8bit": 224
+    },
+    {
+      "fixed_camera_frame": 455,
+      "only_lamp": "Sweep",
+      "light_frame": 474,
+      "average_luma_8bit": 18.18183,
+      "peak_luma_8bit": 225
+    }
+  ]
+}

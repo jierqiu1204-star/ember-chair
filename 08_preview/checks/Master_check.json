@@ -1,0 +1,20 @@
+[
+  {
+    "frame": 1,
+    "MP4_index_0_based": 0,
+    "MP4_vs_PNG_mean_absolute_RGB_difference_8bit": 1.67456,
+    "MP4_vs_CPU_mean_absolute_RGB_difference_8bit": 1.67464
+  },
+  {
+    "frame": 300,
+    "MP4_index_0_based": 299,
+    "MP4_vs_PNG_mean_absolute_RGB_difference_8bit": 1.8089,
+    "MP4_vs_CPU_mean_absolute_RGB_difference_8bit": 1.81271
+  },
+  {
+    "frame": 600,
+    "MP4_index_0_based": 599,
+    "MP4_vs_PNG_mean_absolute_RGB_difference_8bit": 1.69154,
+    "MP4_vs_CPU_mean_absolute_RGB_difference_8bit": 1.69114
+  }
+]

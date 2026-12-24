@@ -1,0 +1,26 @@
+{
+  "Ember.blend": {
+    "objects": 329,
+    "camera": "01   /   Dolly",
+    "materials": 16,
+    "external_dependencies": 0,
+    "cycles_samples": 24,
+    "profile": "AgX / AgX - High Contrast"
+  },
+  "Ember_Baked.blend": {
+    "objects": 329,
+    "camera": "01   /   Dolly",
+    "materials": 16,
+    "external_dependencies": 0,
+    "cycles_samples": 24,
+    "profile": "AgX / AgX - High Contrast"
+  },
+  "Ember_Edit.blend": {
+    "sources": [
+      "//../04_render/S01/",
+      "//../06_audio/01_Ember.wav",
+      "//../06_audio/02_Contact.wav"
+    ],
+    "frame_count": 600
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "system": "5.3.1",
+  "relative_file": "01_project/Ember_Controls.blend",
+  "sha256": "2123545f47fefa041df9d95385db8256a46522bab1f28729e258fdd56b5ba2b4",
+  "master_sha256": "2083cc52dc2de78b6480bf8cd6f3631680ea0976c4664a40aefb00deffe7223e",
+  "same_shot_as_master": "S01",
+  "pose_controls": 7,
+  "animated_pose_controls": {
+    "Camera": "01   /   Dolly",
+    "Brush": "04   /   Brush • ribbon",
+    "Sweep": "07   /   Sweep • focused",
+    "Amber": "06   /   Amber • cove"
+  },
+  "animated_transform_channels": 28,
+  "rigid_parts": 316,
+  "rotary_groups": {
+    "Medallion.L": 47,
+    "Medallion.R": 47
+  },
+  "tested_root_offset_m": 0.1,
+  "tested_rotary_radians": 0.38,
+  "tested_camera_and_light_offsets_m": 0.01,
+  "frames_compared": 600,
+  "fractional_times_compared": 697,
+  "matched_objects": 329,
+  "max_frame_matrix_error": 4.917297309354335e-16,
+  "max_subframe_matrix_error": 4.917297309354335e-16,
+  "max_optics_and_energy_error": 0.0,
+  "result": "PASS"
+}

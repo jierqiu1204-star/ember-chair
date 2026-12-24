@@ -1,0 +1,13 @@
+﻿编号,素材或工具,实际位置,来源和使用范围,核验依据,署名及交付处理
+M01,椅体及摄影棚,01_project/Ember.blend,本项目建模，包括 316 个可分别检查的产品部件。未导入第三方模型或扫描件。,工程集合 01 至 06，08_preview/checks/Motion.json,作品权属按本单处理，未用外购模型
+M02,材质、图案与细节,01_project/Ember.blend,内置节点、织物 UV、几何缝线、皮标和日落图形。未引入外部图像、HDRI、商标或付费插件。,主工程材质节点和网格。照片、姓名、商标授权均不适用。,片内无文字及额外素材署名
+M03,摄影与灯光,01_project/Ember.blend,本项目关键帧和相机、景深、灯光能量曲线。,08_preview/checks/Camera.csv，08_preview/S01/Light_pass.jpg,同主工程
+M04,控制骨和逐帧烘焙,01_project/Ember_Controls.blend 及 03_cache/Ember_Baked.blend,同一镜头的两种编辑方式。烘焙参数见 03_cache/Bake_settings.json。座布为预设弧面，无外部仿真缓存。,08_preview/checks/Controls.json 及 Verification.txt,同主工程
+A01,器乐,06_audio/01_Ember.wav,由 OpenAI Sound 为本项目生成，裁整、均衡和淡入淡出。,Audio_sources.csv、Rights.md 及使用条款链接,披露生成工具。未采用客户样片音乐或第三方曲库曲目。
+A02,材质拟音,06_audio/02_Contact.wav,由 OpenAI Sound 单独生成，剪取四段非语言声响并定位。,Audio_sources.csv、Audio_cues.csv 及 Rights.md,无旁白、声纹克隆或外部录音
+A03,合并母带,06_audio/03_Master.wav,仅混合 A01 和 A02，片长 10 秒。,Audio_sources.csv、08_preview/checks/Sound.json,与两条分轨为同一声音内容，不重复叠加
+P01,图序、后期与成片,04_render、05_edit、07_output,本片渲染图、剪辑工程和编码结果。外部工具仅用于制作和编码，不交付软件本体。,Work_index.csv 和 08_preview/checks/Streams.json,使用 Blender 5.3.1 与 FFmpeg 7.1.1，版本见 Candidate.csv
+P02,预览与证据,08_preview,同一成片的低码率小样、联系表及技术复核。单灯图为单独测试。,Work_index.csv、08_preview/checks,不含外部视频画面或音频
+P03,版面字体,08_preview/S01、08_preview/Ember.jpg、02_assets/Contract_Annex.pdf,预览标签使用 Avenir Next 的栅格文字。合同附件使用系统华文黑体子集。动画和剪辑不依赖字体文件。,Rights.md 的字体段落和系统授权入口,字体权利归原权利人，不分发独立可安装字库
+T01,制作与复验工具,05_edit/export_master.py、08_preview/checks,本片制作使用 OpenAI Codex 辅助。复验脚本为本项目编制，不捆绑二进制软件。,Rights.md，脚本与 Verification.txt,按项目约定处理。Blender 和 FFmpeg 保留其自身许可。
+R01,题材说明与参考样片,仅作参考，未随包交付,买家提供折叠椅题材与参考资料。仅研究灯光、焦点与产品展示方法。,对照交付目录和 Work_index.csv,没有复制参考片、音乐、品牌标志或人物。参考授权不转交。

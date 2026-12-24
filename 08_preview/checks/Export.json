@@ -1,0 +1,13 @@
+{
+  "ffmpeg": "7.1.1",
+  "source_frames": 600,
+  "premix": "06_audio/03_Master.wav",
+  "premix_sha256": "863b4ba556433eb6ee0f1c623abf374df60cee24e3422d123be3323c775f8afc",
+  "output_seconds": "10.000000",
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "export_script_sha256": "10a5abffaa8aa64e0dd9406dbbac1e28e05c5cd156f5f4cc624938b2605dbdb5",
+  "master_sha256": "6004958955ba2d14852008fc6c11058b6376017bccce5ca0e540c6d2eb98189f",
+  "independent_export_sha256": "6004958955ba2d14852008fc6c11058b6376017bccce5ca0e540c6d2eb98189f",
+  "identical_on_test_machine": true
+}

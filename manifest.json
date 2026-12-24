@@ -1,0 +1,186 @@
+{
+  "title": "余温 / EMBER",
+  "type": "商业广告 / 折叠椅环绕特写",
+  "version": "1.1",
+  "blender": "5.3.1",
+  "renderer": "Cycles",
+  "render_device": "Metal on production machine",
+  "samples": 24,
+  "adaptive_threshold": 0.034,
+  "tone": "AgX - High Contrast",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "frame_range_inclusive": [
+    1,
+    600
+  ],
+  "seconds": 10,
+  "shots": 1,
+  "handedness": "Blender Z up",
+  "units": "metres",
+  "shotlist": "shotlist.csv",
+  "entry": "README.md",
+  "outputs": {
+    "master": {
+      "path": "07_output/Ember_1080p60.mp4",
+      "bytes": 17533563,
+      "sha256": "6004958955ba2d14852008fc6c11058b6376017bccce5ca0e540c6d2eb98189f"
+    },
+    "project": {
+      "path": "01_project/Ember.blend",
+      "bytes": 15575820,
+      "sha256": "2083cc52dc2de78b6480bf8cd6f3631680ea0976c4664a40aefb00deffe7223e"
+    },
+    "controls": {
+      "path": "01_project/Ember_Controls.blend",
+      "bytes": 15591563,
+      "sha256": "2123545f47fefa041df9d95385db8256a46522bab1f28729e258fdd56b5ba2b4"
+    },
+    "baked": {
+      "path": "03_cache/Ember_Baked.blend",
+      "bytes": 16675172,
+      "sha256": "b21daa7360045147b9e2be6dfd6aac525c05a535dbbee5d8c228d0fa7903fb4b"
+    },
+    "edit": {
+      "path": "05_edit/Ember_Edit.blend",
+      "bytes": 599113,
+      "sha256": "57b057708b3751d870fd326b6a9632f45c9b1f0753ba865178b5f9adb68602bd"
+    },
+    "preview": {
+      "path": "08_preview/S01/S01_Ember_720p60.mp4",
+      "bytes": 3945051,
+      "sha256": "e452a108693e4ddd79a48d5cd7e078f7df076568e09138dc1e72795a9b51b68c"
+    },
+    "contact": {
+      "path": "08_preview/S01/Contact.jpg",
+      "bytes": 292718,
+      "sha256": "fc1987cf51eff2f8781dcbefe1115005f8784b6b965679b8518ac863ee1de4db"
+    },
+    "comparison": {
+      "path": "08_preview/S01/Master_check.jpg",
+      "bytes": 761698,
+      "sha256": "4988cde579e691f1c25cc3eaca5d3c16cb5c77811e0554eb886535106a701eb5"
+    },
+    "lighting_test": {
+      "path": "08_preview/S01/Light_pass.jpg",
+      "bytes": 272774,
+      "sha256": "8bf487e88b2c90f96fe53b621894b4105c4e3df4a98e210d3f75f41d06ea747a"
+    },
+    "music": {
+      "path": "06_audio/01_Ember.wav",
+      "bytes": 1920044,
+      "sha256": "fc99138231e2fd4c6483f3dcb0cd3a7676340af96d794a5cf259b58b0c0b2d56"
+    },
+    "foley": {
+      "path": "06_audio/02_Contact.wav",
+      "bytes": 1920044,
+      "sha256": "6ef32cfeadbea21488ddd5e52fa2e4f93b23252dd18c0039068c71fca362cfc2"
+    },
+    "premix": {
+      "path": "06_audio/03_Master.wav",
+      "bytes": 1920044,
+      "sha256": "863b4ba556433eb6ee0f1c623abf374df60cee24e3422d123be3323c775f8afc"
+    }
+  },
+  "audio": {
+    "rate": 48000,
+    "channels": 2,
+    "format": "PCM 16-bit stereo WAV",
+    "separate_tracks": 2,
+    "premixes": 1,
+    "voiceover": false,
+    "sources": "02_assets/Audio_sources.csv",
+    "cues": "02_assets/Audio_cues.csv"
+  },
+  "geometry": "Editable folding chair in open pose, 316 product parts and built-in procedural materials. Animated camera and lights. No character or mechanical folding shot.",
+  "simulation": "No simulations. The seat is a modeled curved surface. Camera and light animation is also available baked at every frame in the baked copy.",
+  "external_assets": [],
+  "post": {
+    "editor": "Blender 5.3.1 VSE",
+    "view_transform": "Standard",
+    "strip_color_space": "sRGB",
+    "encoding": "FFmpeg 7.1.1, libx264 and AAC",
+    "script": "05_edit/export_master.py",
+    "export_test": "08_preview/checks/Export.json",
+    "external_plugins": []
+  },
+  "rights": "02_assets/Rights.md",
+  "asset_sources": "02_assets/BOM.csv",
+  "schedule": "02_assets/File_schedule.csv",
+  "ai_assistance": [
+    "OpenAI Codex",
+    "OpenAI Sound"
+  ],
+  "tests": "08_preview/checks",
+  "frame_count": 600,
+  "color_output": "16-bit RGB PNG in sRGB",
+  "shutter_frames": 0.36,
+  "sequence": {
+    "shot": "S01",
+    "first": "04_render/S01/Ember_0001.png",
+    "last": "04_render/S01/Ember_0600.png",
+    "frames": 600,
+    "bit_depth": 16,
+    "channels": "RGB",
+    "ledger": "08_preview/checks/Frames.csv",
+    "render_path": "//../04_render/S01/Ember_"
+  },
+  "camera": {
+    "shot": "S01",
+    "orbit_deg": 360,
+    "animated_lens_and_focus": true,
+    "ribbon_light_relative_net_deg": 130,
+    "trajectory": "08_preview/checks/Camera.csv"
+  },
+  "rig": {
+    "role": "Same shot as main file, optional bone controls",
+    "collection": "09  /  Pose controls",
+    "render_path": "//../04_render/Control_Check/Check_",
+    "rigid_parts": 316,
+    "pose": [
+      "Chair",
+      "Medallion.L",
+      "Medallion.R"
+    ],
+    "animated": [
+      "Camera",
+      "Brush",
+      "Sweep",
+      "Amber"
+    ],
+    "test": "08_preview/checks/Controls.json"
+  },
+  "bake_settings": "03_cache/Bake_settings.json",
+  "candidate": "02_assets/Candidate.csv",
+  "review_points": "08_preview/Cue_sheet.csv",
+  "still_tests": "08_preview/checks/Still_tests.json",
+  "work_index": {
+    "path": "02_assets/Work_index.csv",
+    "bytes": 63564,
+    "sha256": "7ff196ed3aae5090f5109dc5bf59434e4e59ff77c3f5103ace0a3fd948f09a7e",
+    "works": 617,
+    "work_bytes": 4605913507
+  },
+  "contract_annex": {
+    "path": "02_assets/Contract_Annex.pdf",
+    "bytes": 462905,
+    "sha256": "8bbb4c869967f10ee7ffcd7b9eee703c6f40663b7e0fe15169f9322905d9e86a"
+  },
+  "authorization": {
+    "purpose": "折叠椅商业广告及配套可编辑工程",
+    "review": "发单方、实际委托客户及指定验收人员可为本单审阅与技术验收下载、复制、打开、播放、检查及重渲。",
+    "transfer": "按 ClawHunt 服务条款第 6 条，平台支付本件赏金后，经平台交付的成果知识产权归发单方。范围及例外见权属说明和合同附件。",
+    "public_license": "未另授公众开源许可。",
+    "evidence": "02_assets/Rights.md"
+  },
+  "files_excluding_schedule": 646,
+  "integrity": "SHA-256 for every file except the schedule itself. Checkout the commit identified in the delivery record.",
+  "verification": {
+    "data": "08_preview/checks/verify.py",
+    "project": "08_preview/checks/reopen.py",
+    "raw_result": "08_preview/checks/Verification.txt"
+  }
+}

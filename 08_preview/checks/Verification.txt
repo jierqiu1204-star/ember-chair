@@ -1,0 +1,2 @@
+blender -b --factory-startup --disable-autoexec -t 1 --python-exit-code 1 -P 08_preview/checks/reopen.py -- 5682
+EMBER_CHECK {"audio_tracks": 2, "baked_channels": 34, "blender": "5.3.1", "cameras": 1, "frames": 600, "images": 600, "matrix_comparisons": 197400, "max_matrix_error": 0.0, "max_optics_and_energy_error": 0.0, "objects": 329, "orbit_deg": 360.0, "result": "PASS", "ribbon_relative_net_deg": 130.0, "rig": {"animated_controls": 4, "bones": 7, "channels": 28, "optics_and_energy_error": 0.0, "rigid_parts": 316, "transform_error": 4.917297309354335e-16}}

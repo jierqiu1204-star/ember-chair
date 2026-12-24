@@ -1,0 +1,22 @@
+{
+  "blender": "5.3.1",
+  "frame_count": 600,
+  "object_count": 329,
+  "vertices": 306626,
+  "physical_parts": 316,
+  "connected_parts": 316,
+  "component_count": 1,
+  "feet_z_m": {
+    "L  Silicone • glide": 0.0,
+    "L  Silicone • glide.001": 0.0,
+    "R  Silicone • glide": 0.0,
+    "R  Silicone • glide.001": 0.0
+  },
+  "camera_travel_deg": 360.0,
+  "maximum_step_deg": 0.9873,
+  "closest_geometry_m": 0.547397,
+  "matrix_delta": 0.0,
+  "optics_lights_delta": 0.0,
+  "primary_sha256": "2083cc52dc2de78b6480bf8cd6f3631680ea0976c4664a40aefb00deffe7223e",
+  "baked_sha256": "b21daa7360045147b9e2be6dfd6aac525c05a535dbbee5d8c228d0fa7903fb4b"
+}

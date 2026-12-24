@@ -1,0 +1,26 @@
+{
+  "purpose": "Spot check of the binding and material highlights in two source files. The original delivery frames are unchanged. Independent test renders are temporary.",
+  "test": "Blender 5.3.1, Cycles CPU, 1 thread, 24 samples, motion blur on, PNG RGB16, 1920 x 1080",
+  "reference": "Delivered image sequence rendered on Metal. Absolute differences measured after reading both PNGs as RGB8.",
+  "result": "PASS",
+  "results": [
+    {
+      "frame": 169,
+      "project": "01_project/Ember_Controls.blend",
+      "project_sha256": "2123545f47fefa041df9d95385db8256a46522bab1f28729e258fdd56b5ba2b4",
+      "delivery_image": "04_render/S01/Ember_0169.png",
+      "delivery_sha256": "2b21573bd6573f2fb6f1f0a9bfc3e103b3e0c967cc937c1e68290181bf59708d",
+      "mean_absolute_rgb_difference_8bit": 0.107533,
+      "p99_absolute_difference_8bit": 1.0
+    },
+    {
+      "frame": 416,
+      "project": "01_project/Ember.blend",
+      "project_sha256": "2083cc52dc2de78b6480bf8cd6f3631680ea0976c4664a40aefb00deffe7223e",
+      "delivery_image": "04_render/S01/Ember_0416.png",
+      "delivery_sha256": "4e14baefe30ca74aa819760bebb2eea0d37dfd10a8fcc141154fa3ba30dd4278",
+      "mean_absolute_rgb_difference_8bit": 0.046399,
+      "p99_absolute_difference_8bit": 1.0
+    }
+  ]
+}

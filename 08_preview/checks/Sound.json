@@ -1,0 +1,23 @@
+{
+  "premix": {
+    "samples": 480768,
+    "channels": 2,
+    "rate": 48000,
+    "correlation": 0.9999999999430693,
+    "peak": 0.7715994119644165
+  },
+  "master": {
+    "samples": 480256,
+    "channels": 2,
+    "rate": 48000,
+    "correlation": 0.9999715838317136,
+    "peak": 0.7714873552322388
+  },
+  "preview": {
+    "samples": 480256,
+    "channels": 2,
+    "rate": 48000,
+    "correlation": 0.999787983094207,
+    "peak": 0.7699707746505737
+  }
+}
